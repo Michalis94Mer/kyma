@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="el"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="strict-origin-when-cross-origin"><title>Kyma</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png"><meta name="theme-color" content="#0b2530"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Kyma"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><link rel="stylesheet" href="style.css"></head><body>
+<aside id="side"><div class="brand"><svg viewBox="0 0 48 24" aria-hidden="true"><path d="M2 12q5.5-14 11 0t11 0 11 0 11 0"/></svg>Kyma</div>
+<nav id="nav" aria-label="Μενού"></nav></aside>
+<main id="main"><header><input id="q" type="search" placeholder="Τραγούδι, καλλιτέχνης ή άλμπουμ" aria-label="Αναζήτηση">
+<button id="add" class="btn">Πρόσθεσε αρχεία</button><input id="files" type="file" multiple accept="audio/*,.mp3,.m4a,.flac,.wav,.ogg,.aac" hidden></header>
+<div id="view"></div></main>
+<section id="now" aria-label="Παίζει τώρα"><button id="down" class="ic" aria-label="Κλείσε το player"></button><div id="stage"><div id="art"></div><div id="ytbox" hidden><div id="yt"></div></div></div>
+<div class="nowt"><div><b id="nt"></b><span id="na"></span></div><button id="nl" class="ic like" aria-label="Αγαπημένο"></button></div><h2>Στη σειρά</h2><div id="queue"></div></section>
+<footer id="bar"><div id="seekwrap"><canvas id="wave"></canvas><input id="seek" type="range" min="0" max="1000" value="0" aria-label="Θέση στο τραγούδι"></div>
+<button class="info" aria-label="Άνοιξε το player"><span id="tart"></span><span class="txt"><b id="tt">Διάλεξε ένα τραγούδι</b><span id="ta"></span></span></button>
+<div class="ctl"><button id="shuf" class="ic" aria-label="Τυχαία σειρά" aria-pressed="false"></button><button id="prev" class="ic" aria-label="Προηγούμενο"></button>
+<button id="play" aria-label="Αναπαραγωγή"></button><button id="next" class="ic" aria-label="Επόμενο"></button><button id="rep" class="ic" aria-label="Επανάληψη" aria-pressed="false"></button></div>
+<div class="right"><span id="time">0:00 / 0:00</span><input id="vol" type="range" min="0" max="100" aria-label="Ένταση"></div></footer><nav id="tabs" aria-label="Κάτω μενού"></nav>
+<div id="menu" role="menu" hidden></div><div id="toast" role="status"></div>
+<dialog id="dlg"><form method="dialog"><h2></h2><p></p><input><div class="row"><button value="no" class="btn ghost" formnovalidate>Άκυρο</button><button value="ok" class="btn"></button></div></form></dialog>
+<audio id="audio"></audio><script src="lang.js"></script><script src="catalog.js"></script><script src="app.js"></script></body></html>
