@@ -72,9 +72,8 @@ const peakQ=[];let peakBusy;async function runPeaks(){if(peakBusy)return;peakBus
 
 /* ---------- covers ---------- */
 const PAL=[['#ffb238','#7a2e2e'],['#ff7a66','#3b1f4a'],['#7fd1c7','#134b5f'],['#f4e3c1','#b5483a'],['#9bb8ff','#25306b'],['#ffd3c9','#94325a'],['#c7e36b','#1f5a47'],['#ffe08a','#21566b']];
-const hash=s=>{let x=7;for(const c of s||'')x=(x*31+c.charCodeAt(0))>>>0;return x};const urls=new Map;
-function cover(t){const l=t.title!=null&&t.id&&T.has(t.id)?localOf(t):null;if(l?.cover){if(!urls.has(l.id))urls.set(l.id,URL.createObjectURL(l.cover));return h('div',{class:'cov'},h('img',{src:urls.get(l.id),alt:''}))}
- return h('div',{class:'cov',html:art(t.album||t.name||t.title)})}
+const hash=s=>{let x=7;for(const c of s||'')x=(x*31+c.charCodeAt(0))>>>0;return x};
+function cover(t){return h('div',{class:'cov',html:art(t.album||t.name||t.title)})}
 const pal=n=>PAL[hash(n)%8];
 function art(n){const x=hash(n),[a,b]=PAL[x%8],[c]=PAL[(x+3+(x>>>5)%4)%8],r=k=>(x>>>k)%8;
  const wave=(y,am,w,sw,col,fill)=>{let d=`M${-w} ${y}q${w/4} ${-am*2} ${w/2} 0`;for(let k=-w/2;k<110;k+=w/2)d+=`t${w/2} 0`;return fill?`<path d="${d}V110H-60z" fill="${col}"/>`:`<path d="${d}" fill="none" stroke="${col}" stroke-width="${sw}"/>`};let g='';
