@@ -1,16 +1,4 @@
 window.LANG={
-"Αρχείο": [
-"File",
-"Archivo"
-],
-"30 δευτ.": [
-"30 sec",
-"30 s"
-],
-"Μόνο link": [
-"Link only",
-"Solo enlace"
-],
 "Δεν βρήκα αρχεία ήχου εκεί.": [
 "No audio files found there.",
 "No encontré archivos de audio ahí."
@@ -39,10 +27,6 @@ window.LANG={
 "Those files could not be saved.",
 "No se pudieron guardar esos archivos."
 ],
-"Αυτό το βίντεο δεν παίζει εδώ μέσα.": [
-"This video can't be played here.",
-"Este vídeo no se puede reproducir aquí."
-],
 "Παύση": [
 "Pause",
 "Pausar"
@@ -51,33 +35,9 @@ window.LANG={
 "Play",
 "Reproducir"
 ],
-"Παίζω το δείγμα των 30 δευτ.": [
-"Playing the 30-second preview.",
-"Suena el fragmento de 30 segundos."
-],
-"Άνοιξέ το στο YouTube": [
-"Open it on YouTube",
-"Ábrelo en YouTube"
-],
-"Το YouTube δεν φορτώνει τώρα.": [
-"YouTube isn't loading right now.",
-"YouTube no carga ahora mismo."
-],
-"Δεν υπάρχει ήχος για αυτό ακόμα.": [
-"No audio for this one yet.",
-"Todavía no hay audio para esta."
-],
-"Βάλε link YouTube": [
-"Add YouTube link",
-"Añadir enlace de YouTube"
-],
 "Αυτό το αρχείο δεν παίζει.": [
 "This file can't be played.",
 "Este archivo no se puede reproducir."
-],
-"Το δείγμα δεν φορτώνει. Δες αν έχεις internet.": [
-"The preview isn't loading. Check your internet connection.",
-"El fragmento no carga. Revisa tu conexión a internet."
 ],
 "Διάλεξε ένα τραγούδι": [
 "Pick a song",
@@ -155,17 +115,9 @@ window.LANG={
 "View album",
 "Ver álbum"
 ],
-"Παίζουν ολόκληρα": [
-"Full songs",
-"Canciones completas"
-],
 "Καλλιτέχνες": [
 "Artists",
 "Artistas"
-],
-"Κατηγορίες": [
-"Genres",
-"Géneros"
 ],
 "Δικά μου": [
 "Library",
@@ -195,10 +147,6 @@ window.LANG={
 "Songs",
 "Canciones"
 ],
-"Όλα τα τραγούδια": [
-"All songs",
-"Todas las canciones"
-],
 "Πάτα την καρδιά σε ένα τραγούδι για να μπει εδώ.": [
 "Tap the heart on a song to keep it here.",
 "Toca el corazón de una canción para guardarla aquí."
@@ -206,10 +154,6 @@ window.LANG={
 "{0}, παίζουν και χωρίς internet.": [
 "{0}, playable offline.",
 "{0}, también sin internet."
-],
-"Σύρε εδώ mp3, m4a, flac ή wav που έχεις στον υπολογιστή. Μένουν σε αυτόν τον browser και παίζουν χωρίς internet. Αν ένα είναι και στον κατάλογο, θα παίζει κι από εκεί.": [
-"Add mp3, m4a, flac or wav files from this device. They stay in this browser and play offline. If a song is also in the catalogue, it will play from there too.",
-"Añade archivos mp3, m4a, flac o wav de este dispositivo. Se quedan en este navegador y suenan sin internet. Si una canción también está en el catálogo, sonará desde ahí."
 ],
 "Διάλεξε αρχεία": [
 "Choose files",
@@ -267,18 +211,6 @@ window.LANG={
 "Added to “{0}”.",
 "Añadida a «{0}»."
 ],
-"Link YouTube": [
-"YouTube link",
-"Enlace de YouTube"
-],
-"Άνοιξε το τραγούδι στο YouTube, αντέγραψε το link και βάλ’ το εδώ. Θα παίζει ολόκληρο μέσα στο Kyma.": [
-"Open the song on YouTube, copy the link and paste it here. It will play in full inside Kyma if the video allows it.",
-"Abre la canción en YouTube, copia el enlace y pégalo aquí. Sonará completa en Kyma si el vídeo lo permite."
-],
-"Αυτό δεν μοιάζει με link από YouTube.": [
-"That doesn't look like a YouTube link.",
-"Eso no parece un enlace de YouTube."
-],
 "Παίξε μετά": [
 "Play next",
 "Reproducir después"
@@ -298,22 +230,6 @@ window.LANG={
 "Βγάλ’ το από την playlist": [
 "Remove from playlist",
 "Quitar de la playlist"
-],
-"Άλλαξε το link YouTube": [
-"Change YouTube link",
-"Cambiar enlace de YouTube"
-],
-"Άνοιξε στο YouTube": [
-"Open on YouTube",
-"Abrir en YouTube"
-],
-"Άνοιξε στο Spotify": [
-"Open on Spotify",
-"Abrir en Spotify"
-],
-"Άνοιξε στο Apple Music": [
-"Open in Apple Music",
-"Abrir en Apple Music"
 ],
 "Διαγραφή από το Kyma": [
 "Delete from Kyma",
@@ -422,5 +338,17 @@ window.LANG={
 "Άκυρο": [
 "Cancel",
 "Cancelar"
+],
+"Σύρε εδώ mp3, m4a, flac ή wav που έχεις στον υπολογιστή. Μένουν σε αυτόν τον browser και παίζουν χωρίς internet.": [
+"Add mp3, m4a, flac or wav files from this device. They stay in this browser and play offline.",
+"Añade archivos mp3, m4a, flac o wav de este dispositivo. Se quedan en este navegador y suenan sin internet."
+],
+"Μπήκαν τελευταία": [
+"Recently added",
+"Añadidas hace poco"
+],
+"Πρόσθεσε πρώτα τραγούδια από τα «Δικά μου».": [
+"Add songs from your Library first.",
+"Primero añade canciones desde tu Biblioteca."
 ]
 };
