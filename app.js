@@ -23,9 +23,12 @@ for(const t of C.tracks)T.set(t.id,t);
 const cat=C.tracks,albumOf=id=>C.albums.find(a=>a.id===id);
 let db;const openDB=new Promise(r=>{const q=indexedDB.open('kyma',1);q.onupgradeneeded=()=>{q.result.createObjectStore('tracks',{keyPath:'id'})};q.onsuccess=()=>{db=q.result;r(db)};q.onerror=()=>r(null)});
 const store=(m,f)=>new Promise((ok,no)=>{if(!db)return no(Error('no db'));const tx=db.transaction('tracks',m),q=f(tx.objectStore('tracks'));tx.oncomplete=()=>ok(q.result);tx.onerror=tx.onabort=()=>no(tx.error)});
-function reg(t){t.local=true;T.set(t.id,t);locals.set(t.id,t);fileFor.set(key(t.title,t.artist),t.id)}
-function unreg(t){T.delete(t.id);locals.delete(t.id);fileFor.clear();for(const x of locals.values())fileFor.set(key(x.title,x.artist),x.id)}
-const localOf=t=>t.local?t:locals.get(fileFor.get(key(t.title,t.artist)));
+const live=t=>/\blive\b|en vivo/i.test(t.title+' '+t.album)?'|live':'';
+const full=t=>'='+norm(t.title)+'|'+norm(t.artist)+'|'+norm(t.album),loose=t=>key(t.title,t.artist)+live(t);
+const index=t=>{for(const k of [full(t),loose(t)])if(!fileFor.has(k))fileFor.set(k,t.id)};
+function reg(t){t.local=true;T.set(t.id,t);locals.set(t.id,t);index(t)}
+function unreg(t){T.delete(t.id);locals.delete(t.id);fileFor.clear();for(const x of locals.values())index(x)}
+const localOf=t=>t.local?t:locals.get(fileFor.get(full(t))??fileFor.get(loose(t)));
 const ytOf=t=>links[t.id]||t.yt;
 const kind=t=>localOf(t)?'file':ytOf(t)?'yt':t.preview?'pre':'none';
 const KN={file:'Αρχείο',yt:'YouTube',pre:'30 δευτ.',none:'Μόνο link'};
